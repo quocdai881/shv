@@ -1,0 +1,65 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Popup</title>
+  <script src="popup.js" defer></script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 15px;
+      width: 300px;
+    }
+
+    .post-id {
+      padding: 10px;
+      margin-bottom: 20px;
+      background-color: #f0f0f0;
+      border-left: 4px solid #2196F3;
+    }
+
+    .link-preview {
+      border: 1px solid #ddd;
+      padding: 15px;
+      background-color: #fafafa;
+      position: relative;
+    }
+
+    .link-preview p {
+      margin: 0 0 10px;
+      word-break: break-all;
+      color: #333;
+    }
+
+    .link-preview button {
+      padding: 6px 12px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .link-preview button:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Block 1: Post ID Display -->
+  <div id="status">Loading...</div>
+  <div class="post-id" id="post-id">
+    Post ID
+  </div>
+
+  <!-- Block 2: Link Preview -->
+  <div class="link-preview">
+    <a id="mega-link" href="" target="_blank"></a>
+  </div>
+
+</body>
+</html>
